@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#1e3a6e"/>
+      <stop offset="100%" stop-color="#08101f"/>
+    </radialGradient>
+    <linearGradient id="liq1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="liq2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="liq3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path d="M52 22h24v8l14 14v52c0 8-6 14-14 14H52c-8 0-14-6-14-14V44l14-14v-8z" fill="#ffffff" fill-opacity="0.08" stroke="#bae6fd" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="41" y="54" width="46" height="17" fill="url(#liq1)" fill-opacity="0.92"/>
+  <rect x="41" y="71" width="46" height="17" fill="url(#liq2)" fill-opacity="0.95"/>
+  <path d="M41 88h46v8c0 6-5 11-11 11H52c-6 0-11-5-11-11v-8z" fill="url(#liq3)"/>
+  <rect x="48" y="18" width="32" height="7" rx="3" fill="#0f172a" stroke="#7dd3fc" stroke-width="2"/>
+  <path d="M47 47v52" stroke="#ffffff" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+</svg>

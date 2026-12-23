@@ -1,0 +1,6 @@
+{
+  "name": "WATER MASTER",
+  "description": "A refined 100-level winter color-sorting glass puzzle game with six game modes, realistic pouring physics, daily challenges, and full mobile and desktop support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
